@@ -281,8 +281,8 @@ Bonuses are taken from the bonus table when a payroll month is processed. Once a
 4. Make sure `dotnet build` and `dotnet test` pass.
 5. Open a pull request describing the change.
 
-Never commit secrets, `.env`, `appsettings.Development.json`, uploaded files (`Storage/`) or logs (`Logs/`).
+
 
 ## License
 
-Add your license here, for example MIT, or mark the repository as proprietary.
+
